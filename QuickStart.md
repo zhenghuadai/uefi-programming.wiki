@@ -1,0 +1,3 @@
+<div class="vt" id="wikimaincol">
+ <h1><a name="编译源代码的步骤："></a>编译源代码的步骤：<a href="#编译源代码的步骤：" class="section_anchor"></a></h1><ul><li>在EDK根目录下建立uefi目录。 </li><li>将文件夹book复制到uefi目录。 </li><li>打开CMD命令行 </li><li>在命令行切换到EDK2根目录 </li><li>在命令行执行 </li><ul><li><tt> edksetup.bat </tt> </li></ul><li>在命令行执行 </li><ul><li><tt> build -p uefi\book\Nt32Pkg\Nt32Pkg.dsc </tt> </li><li><tt> build -p uefi\book\AppPkg\AppPkg.dsc </tt> </li><li><tt> build -p uefi\book\GUIPkg\GUIPkg.dsc </tt> </li></ul></ul>
+ </div>
