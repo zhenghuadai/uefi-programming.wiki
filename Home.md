@@ -1,1 +1,1 @@
-Welcome to the uefi-programming wiki!
+Welcome to the uefi principles and programming wiki!
